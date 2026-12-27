@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#d9edf8" />
+    <title>Lovegotchi: Growing Together</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="config.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <div>
+          <small>♡ A LITTLE CREATURE, A LOT OF LOVE</small>
+          <h1>lovegotchi<span></span></h1>
+        </div>
+        <div class="tools">
+          <button id="mute" class="quiet" aria-label="Turn sound off">🔊</button
+          ><button id="reset" class="quiet" aria-label="Restart game">↻</button>
+        </div>
+      </header>
+      <section id="opening" class="card opening">
+        <p class="eyebrow">SPECIAL DELIVERY</p>
+        <h2>A little surprise for <span id="partner"></span></h2>
+        <button id="egg" class="egg" aria-label="Tap the egg"></button>
+        <p id="eggText">Tap the egg 3 times to hatch your little friend!</p>
+        <div id="naming" hidden>
+          <label for="petName">Give your little friend a name</label
+          ><input id="petName" maxlength="24" value="Meng" /><button id="start" class="primary">
+            Let's grow together!
+          </button>
+        </div>
+      </section>
+      <section id="game" hidden>
+        <section class="card meter">
+          <div class="spread"><span>LOVE METER ♡</span><strong id="percent">0%</strong></div>
+          <progress id="progress" max="100" value="0"></progress>
+          <div class="spread"><small id="level"></small><small id="count"></small></div>
+        </section>
+        <section class="room card" id="room">
+          <div class="window"><i></i><b>☁</b><em>✦</em></div>
+          <div class="shelf">🪴 <span>♡</span></div>
+          <div class="speech" id="speech" aria-live="polite">Hello, love!</div>
+          <div class="rug"></div>
+          <div id="penguin" class="penguin" role="img" aria-label="A cute little cat">
+            <svg viewBox="0 0 220 220">
+              <ellipse cx="110" cy="200" rx="66" ry="10" fill="#7ba6bb" opacity=".22" />
+              <g class="body">
+                <path
+                  d="M158 180C206 184 208 132 184 126"
+                  fill="none"
+                  stroke="#d98f4e"
+                  stroke-width="17"
+                  stroke-linecap="round"
+                />
+                <ellipse
+                  cx="110"
+                  cy="156"
+                  rx="55"
+                  ry="42"
+                  fill="#f2ae68"
+                  stroke="#b9743c"
+                  stroke-width="3"
+                />
+                <ellipse cx="110" cy="166" rx="32" ry="29" fill="#fffaf2" />
+                <ellipse
+                  cx="85"
+                  cy="195"
+                  rx="19"
+                  ry="10"
+                  fill="#fffaf2"
+                  stroke="#b9743c"
+                  stroke-width="3"
+                />
+                <ellipse
+                  cx="135"
+                  cy="195"
+                  rx="19"
+                  ry="10"
+                  fill="#fffaf2"
+                  stroke="#b9743c"
+                  stroke-width="3"
+                />
+                <path
+                  d="M52 88L52 34Q55 27 63 32L97 56ZM168 88L168 34Q165 27 157 32L123 56Z"
+                  fill="#f2ae68"
+                  stroke="#b9743c"
+                  stroke-width="3"
+                  stroke-linejoin="round"
+                />
+                <path d="M61 68V43L84 59ZM159 68V43L136 59Z" fill="#edb6c4" />
+                <ellipse
+                  cx="110"
+                  cy="101"
+                  rx="67"
+                  ry="53"
+                  fill="#f2ae68"
+                  stroke="#b9743c"
+                  stroke-width="3"
+                />
+                <path
+                  d="M110 50V71M94 52L97 68M126 52L123 68"
+                  stroke="#d98f4e"
+                  stroke-width="6"
+                  stroke-linecap="round"
+                />
+                <ellipse cx="110" cy="124" rx="31" ry="21" fill="#fffaf2" />
+                <g class="eyes" fill="#29485e">
+                  <ellipse cx="84" cy="102" rx="6" ry="9" />
+                  <ellipse cx="136" cy="102" rx="6" ry="9" />
+                  <circle cx="86" cy="98" r="2.5" fill="#fff" />
+                  <circle cx="138" cy="98" r="2.5" fill="#fff" />
+                </g>
+                <g
+                  class="happy-eyes"
+                  fill="none"
+                  stroke="#29485e"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                >
+                  <path d="M76 105Q84 92 92 105M128 105Q136 92 144 105" />
+                </g>
+                <ellipse cx="66" cy="119" rx="10" ry="5" fill="#edb6c4" />
+                <ellipse cx="154" cy="119" rx="10" ry="5" fill="#edb6c4" />
+                <path d="M103 114H117L110 122Z" fill="#d9738f" />
+                <path
+                  d="M110 122Q108 133 99 129M110 122Q112 133 121 129"
+                  fill="none"
+                  stroke="#29485e"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M62 125L32 120M63 133L35 139M158 125L188 120M157 133L185 139"
+                  stroke="#8a5a35"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M73 147Q110 164 147 147"
+                  fill="none"
+                  stroke="#679ec6"
+                  stroke-width="9"
+                  stroke-linecap="round"
+                />
+                <circle cx="110" cy="161" r="8" fill="#f4cf77" stroke="#cda45c" stroke-width="2" />
+                <path
+                  class="crown"
+                  d="M84 53L78 22L97 37L110 13L123 37L142 22L136 53Z"
+                  fill="#f4cf77"
+                  stroke="#cda45c"
+                  stroke-width="3"
+                />
+              </g>
+            </svg>
+          </div>
+          <div id="effect" class="effect" aria-hidden="true"></div>
+          <p class="petlabel" id="petLabel"></p>
+        </section>
+        <nav class="actions" aria-label="Lovegotchi actions">
+          <button data-open="feed"><span>🍵</span>Feed</button
+          ><button data-open="hug"><span>🫂</span>Hug</button
+          ><button data-open="chat"><span>💬</span>Chat</button
+          ><button data-open="gift"><span>🎁</span>Gift <i id="lock">🔒</i></button>
+        </nav>
+        <p class="hint" id="hint">Try every activity first to unlock the surprise!</p>
+      </section>
+      <footer>made with love, by @Gaanggers</footer>
+    </main>
+    <dialog id="modal">
+      <div class="modal-head">
+        <h2 id="modalTitle"></h2>
+        <button id="close" aria-label="Close">×</button>
+      </div>
+      <div id="modalBody"></div>
+    </dialog>
+  </body>
+</html>
