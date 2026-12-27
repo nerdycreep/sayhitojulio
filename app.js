@@ -508,7 +508,7 @@ pg.tabIndex = 0;
 // The cat occasionally asks for something until every activity is tried.
 const asks = () => {
   const o = [];
-  if (s.fed.length < C.foods.length) o.push([s.name + ' is hungry... a snack, please? 🍵', '🍵']);
+  if (s.fed.length < C.foods.length) o.push([s.name + ' is hungry... a snack, please?', '🍵']);
   if (s.hugged < 2) o.push(['Can I have a hug, ' + C.nickname + '?', '🫂']);
   if (s.chats.length < C.chats.length) o.push(['Talk to me, ' + C.nickname + '!', '💬']);
   o.push(['Pet me, I want some cuddles~', '💗']);
