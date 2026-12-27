@@ -4,7 +4,7 @@
 // ============================================
 window.LOVE_CONFIG = {
   // ---------- Nama ----------
-  partner: '(nama pasangan)',   // muncul di halaman pembuka
+  partner: 'Julio',   // muncul di halaman pembuka
   petName: 'Meng',              // nama bawaan kucing
   nickname: 'love',             // panggilan sayang
 
@@ -33,7 +33,7 @@ window.LOVE_CONFIG = {
   // ---------- Reaksi saat kucing dielus ----------
   petLines: [
     'Purrr, that tickles...',
-    'This feels so nice~',
+    'This feels so nice..',
     'Meow, more!',
     'Your hands are so warm ♡',
     'I’m so happy!'
@@ -52,6 +52,6 @@ I wish for us to have so much more ahead of us. More memories to look back on, m
 
 I’m so grateful that out of all the people in this world, I get to love you and be loved by you. And in every chapter that comes next, I hope it’s still your hand I’ll be holding. I love you endlessly, my love. More than yesterday, and always with room for more.
 
-Forever yours (your name)
+Forever yours, Jun zhein
 `
 };
