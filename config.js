@@ -6,7 +6,7 @@ window.LOVE_CONFIG = {
   // ---------- Nama ----------
   partner: 'Julio',   // muncul di halaman pembuka
   petName: 'Meng',              // nama bawaan kucing
-  nickname: 'love',             // panggilan sayang
+  nickname: 'Julio',             // panggilan sayang
 
   // ---------- Warna kucing ----------
   colors: {
