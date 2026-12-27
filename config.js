@@ -27,7 +27,7 @@ window.LOVE_CONFIG = {
     { q: 'Apakah kamu mencintaiku?',              a: 'emang masih perlu ditanyain?:v broke the scale sayang cintaku padamu' },
     { q: 'Apakah kamu merindukanku?',              a: 'kepo' },
     { q: 'Kenapa kamu imut sekali?',         a: 'Iyalah kan aku made by Junyi, jelas imut maap ye:v' },
-    { q: 'Apa yang ingin kamu sampaikan hari ini?', a: 'Please remember that you are loved, appreciated, and worth all the good things this world has to offer. jangan terlalu sering meragukan diri sendiri, ya. aku tahu kamu punya banyak hal yang lagi diperjuangin dan mungkin nggak semuanya berjalan sesuai keinginan kamu. but that's okay sayangku. kamu nggak harus selalu menjadi versi terbaik dirimu setiap hari. sometimes, simply getting through the day is enough. aku harap kamu selalu punya alasan untuk tersenyum sampai behelnya keliatan, punya orang orang baik di sekitar kamu, dan nggak pernah kehilangan nafsu makan.' }
+    { q: 'Apa yang ingin kamu sampaikan hari ini?', a: "Please remember that you are loved, appreciated, and worth all the good things this world has to offer. jangan terlalu sering meragukan diri sendiri, ya. aku tahu kamu punya banyak hal yang lagi diperjuangin dan mungkin nggak semuanya berjalan sesuai keinginan kamu. but that's okay sayangku. kamu nggak harus selalu menjadi versi terbaik dirimu setiap hari. sometimes, simply getting through the day is enough. aku harap kamu selalu punya alasan untuk tersenyum sampai behelnya keliatan, punya orang orang baik di sekitar kamu, dan nggak pernah kehilangan nafsu makan." }
   ],
 
   // ---------- Reaksi saat kucing dielus ----------
