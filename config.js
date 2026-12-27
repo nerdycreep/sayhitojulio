@@ -50,6 +50,6 @@ aku mau bilang terima kasih untuk semua hal yang sudah kamu lakukan selama ini. 
 
 jujur, aku senang bisa mengenal kamu sejauh ini walaupun iya dulu kamu nyebelin. terima kasih sudah menjadi bagian dari hari hari aku hari aku yang hetic hari aku yang boring, udah berbagi banyak cerita, dan udah ada banyak momen yang mungkin nantinya akan kita ingat sambil cekikikan lagi. I hope we get to make so many more memories together. masih banyak hal yang mau aku ceritain masih banyak hal yang ingin aku tanya. And i hope we keep choosing each other, not just on special days like this, tapi di hari hari biasa when nothing special happens.
 
-Forever yours, Jun zhein
+Jun zhein
 `
 };
