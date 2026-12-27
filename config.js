@@ -44,13 +44,11 @@ window.LOVE_CONFIG = {
   // Paragraf pertama = salam, paragraf terakhir = tanda tangan.
   // Jangan pakai tanda ` di dalam surat.
   letter: `
-Happy mensive, my sweetest love!
+Halo selamat 27 ke-8 kalinya,
 
-I hope you know how much happiness you bring into my life, even in the simplest ways. Having you by my side makes ordinary days feel worth remembering. I love every little thing about us, from our silly conversations and endless laughter to the quiet moments when simply knowing I have you is enough to make everything feel right.
+aku mau bilang terima kasih untuk semua hal yang sudah kamu lakukan selama ini. thank you for always being there, for listening me, dan untuk semua perhatian kecil yang kecil banget sampe kamu sendiri ngga sadar. aku tahu aku juga bukan orang yang selalu mudah dipahami, ya banyak tingkah, banyak maunya, bahkan bisa tiba tiba nyebelin dimata kamu tanpa alasan. but thank you for waiting me, being patient with me and for making me feel appreciated in your own little ways. Aku beneran senang punya kamu.
 
-I wish for us to have so much more ahead of us. More memories to look back on, more dreams to share, more little adventures, and more days where we get to choose each other all over again. I may not always have the perfect words to express how much you mean to me, but I hope you never doubt how deeply you are loved. If there’s one thing I’m certain of, it’s that having you in my life is one of the sweetest things that has ever happened to me.
-
-I’m so grateful that out of all the people in this world, I get to love you and be loved by you. And in every chapter that comes next, I hope it’s still your hand I’ll be holding. I love you endlessly, my love. More than yesterday, and always with room for more.
+jujur, aku senang bisa mengenal kamu sejauh ini walaupun iya dulu kamu nyebelin. terima kasih sudah menjadi bagian dari hari hari aku hari aku yang hetic hari aku yang boring, udah berbagi banyak cerita, dan udah ada banyak momen yang mungkin nantinya akan kita ingat sambil cekikikan lagi. I hope we get to make so many more memories together. masih banyak hal yang mau aku ceritain masih banyak hal yang ingin aku tanya. And i hope we keep choosing each other, not just on special days like this, tapi di hari hari biasa when nothing special happens.
 
 Forever yours, Jun zhein
 `
