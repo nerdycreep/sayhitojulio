@@ -645,3 +645,14 @@ dialog::backdrop {
 #mute {
   font-size: 18px;
 }
+
+/* Telur tanpa kotak biru saat ditap */
+.egg {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.egg:focus,
+.egg:focus:not(:focus-visible) {
+  outline: none;
+}
